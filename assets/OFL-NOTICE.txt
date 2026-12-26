@@ -1,0 +1,1 @@
+The digit and label images are rendered from the Oswald typeface, Copyright The Oswald Project Authors, licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
