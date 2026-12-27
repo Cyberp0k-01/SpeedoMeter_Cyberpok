@@ -9,6 +9,7 @@ A native [PengVIn](https://app.radicle.xyz/nodes/seed.radicle.garden/rad:z2K8fti
 - Hidden on foot, in the first-person car view, while the pause menu or phone is open, and on loading screens
 - **F6** turns it on and off (rebindable)
 
+![preview](Documents/preview.png)
 
 What's new: see [CHANGELOG.md](CHANGELOG.md).
 
@@ -27,6 +28,7 @@ Get `speedometer_cyberpok-<version>.zip` from [Releases](../../releases).
 2. Extract the zip into `~/.local/share/PengVIn/mods/`. Make the `mods` folder if it's missing.
 3. Check that `~/.local/share/PengVIn/mods/speedometer_cyberpok/mod.toml` exists.
 4. Start the game and get in a car.
+
 
 ## Settings
 
@@ -53,3 +55,5 @@ Put `libspeedometer_cyberpok.so` next to `mod.toml` in a folder named `speedomet
 ## License
 
 GPL-3.0-or-later (see `LICENSE`), because it includes PengVIn's mod library. Not affiliated with the game's makers or PengVIn.
+
+![preview2](Documents/screenshot2.png)
