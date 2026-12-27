@@ -1,12 +1,6 @@
 # Changelog
 
-## 2.1.0 (unreleased, modified fork)
-
-- Renamed to SpeedoMeter_Cyberpok (library `libspeedometer_cyberpok.so`).
-- New look modelled on dx-fh4speed / fh4speed (GPL-3.0): rev dial with red zone, gear ring, large slanted speed digits, ABS/HBK lamps.
-- Gear and revs are estimated from speed. ABS/HBK follow the default brake and handbrake controls.
-
-## 2.0.0 (2026-12-20)
+## 1.0.0 (2026-12-27)
 
 First public release, rewritten for PengVIn's native mod system (ABI v1).
 
